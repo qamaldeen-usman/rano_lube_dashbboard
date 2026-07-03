@@ -1,0 +1,71 @@
+/* Make the entire dashboard dark */
+:host {
+  display: block;
+  background-color: #121212 !important;
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+/* Customize the card containers to be dark */
+.card {
+  border-radius: 12px;
+  background-color: #1e1e1e !important;
+  border: 1px solid #333333;
+  color: #ffffff !important;
+}
+
+/* Override Bootstrap card headers */
+.card-header {
+  background-color: #2d2d2d !important;
+  border-bottom: 1px solid #444444 !important;
+  color: #ffffff !important;
+}
+
+/* Customize the table to fit the dark theme */
+.table {
+  color: #e0e0e0 !important;
+}
+.table-hover tbody tr:hover {
+  color: #ffffff;
+  background-color: #2a2a2a !important;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #222222 !important;
+}
+
+/* Make the warning card pop but stay readable */
+.bg-warning {
+  background-color: #ffc107 !important;
+  color: #000000 !important; /* Black text for yellow background */
+  border: none;
+}
+
+/* Adjust the primary card (Stock Value) */
+.bg-primary {
+  background-color: #0d6efd !important;
+  border: none;
+}
+
+/* Adjust the success card (SKUs) */
+.bg-success {
+  background-color: #198754 !important;
+  border: none;
+}
+
+/* Fix badges */
+.badge {
+  font-weight: 500;
+  padding: 6px 12px;
+}
+
+/* Adjust the navbar for a dark theme */
+.navbar {
+  background-color: #0a0a0a !important;
+  border-bottom: 1px solid #333;
+}
+.navbar-brand, .navbar-brand strong {
+  color: #ffffff !important;
+}
+.navbar span {
+  color: #aaaaaa !important;
+}

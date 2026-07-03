@@ -1,0 +1,6 @@
+/* You can add global styles to this file, and also import other style files */
+.nav-logo {
+  height: 45px;       /* Limits the logo height to a neat 45px */
+  width: auto;        /* Keeps the aspect ratio perfect so it doesn't stretch */
+  object-fit: contain;
+}

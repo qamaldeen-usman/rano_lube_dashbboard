@@ -1,0 +1,12 @@
+{
+  "inventory" : [
+  { "id": 1, "name": "TUKANA 20W-50", "category": "TUKANA (Petrol)", "stationLocation": "Kano HQ", "quantityInLiters": 850, "threshold": 400, "pricePerLiter": 18250 },
+  { "id": 2, "name": "TUKANA SAE-40", "category": "TUKANA (Petrol)", "stationLocation": "Lagos Depot", "quantityInLiters": 520, "threshold": 300, "pricePerLiter": 11550 },
+  { "id": 3, "name": "TUKANA Super 20W-50", "category": "TUKANA (Petrol)", "stationLocation": "Abuja HQ", "quantityInLiters": 600, "threshold": 300, "pricePerLiter": 11350 },
+
+  { "id": 4, "name": "SUBRA Super SAE-40", "category": "SUBRA (Diesel)", "stationLocation": "Kaduna HQ", "quantityInLiters": 180, "threshold": 250, "pricePerLiter": 12400 },
+  { "id": 5, "name": "SUBRA 15W-40", "category": "SUBRA (Diesel)", "stationLocation": "Kano HQ", "quantityInLiters": 1200, "threshold": 500, "pricePerLiter": 14450 }
+
+]
+
+}
